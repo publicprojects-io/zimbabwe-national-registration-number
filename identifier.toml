@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "zimbabwe-national-registration-number"
+crate = "zimbabwe-national-registration-number"
+owner_team = "publicprojects-io/zimbabwe-national-registration-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Zimbabwe"
+name_en = "Zimbabwe"
+iso = "ZW"
+
+[identifier]
+name = "National Registration Number"
+name_en = "National Registration Number"
+reference_title = "National identification number"
+reference_url = "https://en.wikipedia.org/wiki/National_identification_number"
+description = "Eleven or twelve characters, written RR-NNNNNN(N)C-DD: a two-digit registration office code, a six- or seven-digit serial, a check letter and a two-digit district code. The check letter is the office code and serial read as one number, modulo 23, looked up in ZABCDEFGHJKLMNPQRSTVWXY. The Registrar-General does not publish it; it is reconstructed from issued numbers."
+where_found = "Printed on the Zimbabwean national identity card (metal or plastic) and birth certificate, and on the voters' roll."
+format = "Eleven or twelve characters, written RR-NNNNNN(N)C-DD: a two-digit registration office code, a six- or seven-digit serial, a check letter and a two-digit district code. The check letter is the office code and serial read as one number, modulo 23, looked up in ZABCDEFGHJKLMNPQRSTVWXY. The Registrar-General does not publish it; it is reconstructed from issued numbers."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"
