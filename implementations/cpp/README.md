@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::zimbabwe_nat
 include(FetchContent)
 FetchContent_Declare(zimbabwe_national_registration_number
   GIT_REPOSITORY https://github.com/publicprojects-io/zimbabwe-national-registration-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(zimbabwe_national_registration_number)
 target_link_libraries(your_target PRIVATE publicprojects::zimbabwe_national_registration_number)

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `zimbabwe_national_registration_number`:
 
 ```sh
-zig fetch --save=zimbabwe_national_registration_number https://github.com/publicprojects-io/zimbabwe-national-registration-number/releases/download/implementations/zig/v0.1.0/zimbabwe-national-registration-number-with-zig-0.1.0.tar.gz
+zig fetch --save=zimbabwe_national_registration_number https://github.com/publicprojects-io/zimbabwe-national-registration-number/releases/download/implementations/zig/v0.1.1/zimbabwe-national-registration-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

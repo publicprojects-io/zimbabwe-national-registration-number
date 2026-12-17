@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Registration Number (Zimbabwe)"
 identifier: zimbabwe-national-registration-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Registration Number |
 | Country | Zimbabwe, ISO 3166 code `ZW` |
 | Slug | `zimbabwe-national-registration-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`zimbabwe-national-registration-number`](https://github.com/publicprojects-io/zimbabwe-national-registration-number/tree/main/implementations/rust) (Rust) |
 

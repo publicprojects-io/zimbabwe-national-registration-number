@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Registration Number (Zimbabwe)"
 identifier: zimbabwe-national-registration-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -155,5 +155,5 @@ function modulo(digits, n):
 
 ## Source
 
-The reference implementation is section `zimbabwe-national-registration-number` of `generator/defs/zimbabwe-national-registration-number/defs/rust.rs` in the Rust
+The reference implementation is section `zimbabwe-national-registration-number` of `zimbabwe-national-registration-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`zimbabwe-national-registration-number`](https://github.com/publicprojects-io/zimbabwe-national-registration-number/tree/main/implementations/rust).

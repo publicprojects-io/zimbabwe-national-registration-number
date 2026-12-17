@@ -1,6 +1,6 @@
 .{
     .name = .zimbabwe_national_registration,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x069b8aa35118178e, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},
